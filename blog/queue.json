@@ -1,18 +1,15 @@
 {
   "site": "https://vknyazevsystem.ru",
   "updated": "2026-12-04",
-  "awaiting": [
-    {
-      "slug": "trening-po-prodazham-dlya-otdela",
-      "path": "articles/trening-po-prodazham-dlya-otdela.md",
-      "title": "Тренинг по продажам для отдела продаж: как выбрать формат и не потратить бюджет впустую",
-      "description": "Как выбрать тренинг по продажам для отдела продаж: офлайн или онлайн, сколько практики нужно, что проверить до оплаты. Чек-лист для руководителя.",
-      "reading_time": "10 мин чтения",
-      "preview_url": "https://vknyazevsystem.ru/blog/preview/aff3c3cebe19/trening-po-prodazham-dlya-otdela/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": [
+    {
+      "slug": "trening-po-prodazham-dlya-otdela",
+      "title": "Тренинг по продажам для отдела продаж: как выбрать формат и не потратить бюджет впустую",
+      "url": "https://vknyazevsystem.ru/blog/trening-po-prodazham-dlya-otdela/",
+      "date": "2026-12-04"
+    },
     {
       "slug": "strah-holodnyh-zvonkov-menedzhery",
       "title": "Менеджеры боятся холодных звонков: что делать руководителю отдела продаж",
