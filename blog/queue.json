@@ -1,7 +1,16 @@
 {
   "site": "https://vknyazevsystem.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "vozrazhenie-dorogo-obuchenie-menedzherov",
+      "path": "articles/vozrazhenie-dorogo-obuchenie-menedzherov.md",
+      "title": "Возражение «дорого»: как научить менеджеров отдела продаж не сдаваться и не раздавать скидки",
+      "description": "Возражение «дорого» в продажах: что за ним стоит, как менеджеру задавать вопросы вместо скидки и как руководителю натренировать это в отделе.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://vknyazevsystem.ru/blog/preview/f3e8f3bb5032/vozrazhenie-dorogo-obuchenie-menedzherov/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
