@@ -1,15 +1,15 @@
 {
   "site": "https://vknyazevsystem.ru",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "vozrazhenie-dorogo-obuchenie-menedzherov",
       "title": "Возражение «дорого»: как научить менеджеров отдела продаж не сдаваться и не раздавать скидки",
+      "url": "https://vknyazevsystem.ru/blog/vozrazhenie-dorogo-obuchenie-menedzherov/",
       "date": "2026-12-11"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "trening-po-prodazham-dlya-otdela",
       "title": "Тренинг по продажам для отдела продаж: как выбрать формат и не потратить бюджет впустую",
