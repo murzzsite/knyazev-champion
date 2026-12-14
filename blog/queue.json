@@ -17,17 +17,15 @@
       "description": "Как описать вакансию менеджера по продажам, что проверить на собеседовании и как ввести новичка в работу, чтобы он не ушёл через два месяца.",
       "reading_time": "4 мин чтения",
       "preview_url": "https://vknyazevsystem.ru/blog/preview/051da0e8c7ee/podbor-menedzherov-po-prodazham/"
-    },
-    {
-      "slug": "vozrazhenie-my-podumaem",
-      "path": "articles/vozrazhenie-my-podumaem.md",
-      "title": "«Мы подумаем»: что делать менеджеру, когда клиент откладывает решение",
-      "description": "Почему клиент говорит «мы подумаем», как менеджеру выяснить настоящую причину без давления и что руководителю отработать с отделом продаж.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://vknyazevsystem.ru/blog/preview/f43ad5af4db1/vozrazhenie-my-podumaem/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "vozrazhenie-my-podumaem",
+      "title": "«Мы подумаем»: что делать менеджеру, когда клиент откладывает решение",
+      "date": "2026-12-18"
+    }
+  ],
   "published": [
     {
       "slug": "vozrazhenie-dorogo-obuchenie-menedzherov",
