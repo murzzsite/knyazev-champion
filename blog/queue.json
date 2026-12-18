@@ -1,6 +1,6 @@
 {
   "site": "https://vknyazevsystem.ru",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "awaiting": [
     {
       "slug": "dozhim-posle-kommercheskogo-predlozheniya",
@@ -19,14 +19,14 @@
       "preview_url": "https://vknyazevsystem.ru/blog/preview/051da0e8c7ee/podbor-menedzherov-po-prodazham/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "vozrazhenie-my-podumaem",
       "title": "«Мы подумаем»: что делать менеджеру, когда клиент откладывает решение",
+      "url": "https://vknyazevsystem.ru/blog/vozrazhenie-my-podumaem/",
       "date": "2026-12-18"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "vozrazhenie-dorogo-obuchenie-menedzherov",
       "title": "Возражение «дорого»: как научить менеджеров отдела продаж не сдаваться и не раздавать скидки",
