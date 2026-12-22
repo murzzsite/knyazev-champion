@@ -199,6 +199,9 @@ p { margin: 0 0 12px; }
 .footer__col h4 { color: #fff; font-family: var(--font-body); font-size: 14px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
 .footer__col a { color: #a3b2d6; font-size: 14.5px; }
 .footer__col a:hover { color: #fff; }
+.footer__maps { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 6px; }
+.footer__maps a { text-decoration: underline; text-underline-offset: 3px; }
+.footer__maps img { width: 180px; height: auto; border-radius: 6px; }
 .logo--footer { color: #fff; }
 .logo--footer span { color: var(--clr-gold); }
 .footer__legal { font-size: 12.5px; color: #7a8bb3; line-height: 1.7; }
