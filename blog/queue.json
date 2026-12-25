@@ -9,18 +9,16 @@
       "description": "Что менеджеру делать после отправки коммерческого предложения: договорённость о следующем шаге, поводы для контакта и контроль со стороны руководителя.",
       "reading_time": "4 мин чтения",
       "preview_url": "https://vknyazevsystem.ru/blog/preview/0cf4dc96bc33/dozhim-posle-kommercheskogo-predlozheniya/"
-    },
-    {
-      "slug": "podbor-menedzherov-po-prodazham",
-      "path": "articles/podbor-menedzherov-po-prodazham.md",
-      "title": "Подбор менеджера по продажам: почему приходят случайные люди и что изменить",
-      "description": "Как описать вакансию менеджера по продажам, что проверить на собеседовании и как ввести новичка в работу, чтобы он не ушёл через два месяца.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://vknyazevsystem.ru/blog/preview/051da0e8c7ee/podbor-menedzherov-po-prodazham/"
     }
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "podbor-menedzherov-po-prodazham",
+      "title": "Подбор менеджера по продажам: почему приходят случайные люди и что изменить",
+      "url": "https://vknyazevsystem.ru/blog/podbor-menedzherov-po-prodazham/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "vozrazhenie-my-podumaem",
       "title": "«Мы подумаем»: что делать менеджеру, когда клиент откладывает решение",
