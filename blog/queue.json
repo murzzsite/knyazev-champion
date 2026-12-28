@@ -1,17 +1,14 @@
 {
   "site": "https://vknyazevsystem.ru",
-  "updated": "2026-12-27",
-  "awaiting": [
+  "updated": "2026-12-28",
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "dozhim-posle-kommercheskogo-predlozheniya",
-      "path": "articles/dozhim-posle-kommercheskogo-predlozheniya.md",
       "title": "Клиент молчит после коммерческого предложения: как вернуть его к решению",
-      "description": "Что менеджеру делать после отправки коммерческого предложения: договорённость о следующем шаге, поводы для контакта и контроль со стороны руководителя.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://vknyazevsystem.ru/blog/preview/0cf4dc96bc33/dozhim-posle-kommercheskogo-predlozheniya/"
+      "date": "2027-01-01"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "podbor-menedzherov-po-prodazham",
