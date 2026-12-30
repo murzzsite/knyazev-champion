@@ -62,7 +62,7 @@
     });
   });
 
-  document.querySelectorAll('a[href*="SystemSVK_bot"]').forEach(a => a.addEventListener('click', () => { if (window.ym) ym(114359533, 'reachGoal', 'zayavka'); }));
+  document.querySelectorAll('a[href*="KnyazevProbot"]').forEach(a => a.addEventListener('click', () => { if (window.ym) ym(114359533, 'reachGoal', 'zayavka'); }));
 
   // ===== FORM SUBMIT → CLOUDFLARE WORKER → TELEGRAM =====
   const form = document.getElementById('leadForm');
