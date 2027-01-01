@@ -1,15 +1,15 @@
 {
   "site": "https://vknyazevsystem.ru",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "dozhim-posle-kommercheskogo-predlozheniya",
       "title": "Клиент молчит после коммерческого предложения: как вернуть его к решению",
+      "url": "https://vknyazevsystem.ru/blog/dozhim-posle-kommercheskogo-predlozheniya/",
       "date": "2027-01-01"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "podbor-menedzherov-po-prodazham",
       "title": "Подбор менеджера по продажам: почему приходят случайные люди и что изменить",
